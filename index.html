@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember &amp; Bean Coffee Roasters</title>
+  <meta name="description" content="Freshly roasted coffee, expert baristas and a cozy corner to enjoy it in.">
+  <!-- Fonts (falls back to system fonts if offline) -->
+   
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <!-- Our stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo"><span class="logo-mark" aria-hidden="true">☕</span> Ember &amp; Bean</a>
+
+      <!-- Mobile menu: a hidden checkbox + label replaces JavaScript -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+      <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#menu" class="btn btn-gold btn-small">Order Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <!-- Floating coffee beans (pure CSS shapes) -->
+      <span class="bean bean-1" aria-hidden="true"></span>
+      <span class="bean bean-2" aria-hidden="true"></span>
+      <span class="bean bean-3" aria-hidden="true"></span>
+      <span class="bean bean-4" aria-hidden="true"></span>
+
+      <div class="container hero-content">
+        <h1>Start Your Day With Fresh Coffee</h1>
+        <p>Small-batch beans, roasted every morning and poured by baristas who care about every cup. Come in, sit down, stay a while.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-gold">Explore Menu</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80" alt="Inside our cozy coffee shop" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2>Our Story</h2>
+          <p>Ember &amp; Bean began in 2014 as a tiny roasting counter with one secondhand roaster and a simple idea: coffee tastes better when you know where it came from.</p>
+          <p>Today we buy directly from small farms, roast in small batches and brew every drink to order. Whether it is a quick espresso or a long afternoon with a book, there is always a seat for you.</p>
+          <a href="#contact" class="btn btn-brown">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MENU ========== -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-sub">Made fresh to order, with beans roasted this week.</p>
+
+        <div class="menu-grid">
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80" alt="Cappuccino" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Cappuccino</h3>
+              <p>Rich espresso with steamed milk and a thick cap of velvety foam.</p>
+              <div class="card-footer"><span class="price">$4.50</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=600&q=80" alt="Espresso" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Espresso</h3>
+              <p>A short, bold shot with caramel sweetness and a golden crema.</p>
+              <div class="card-footer"><span class="price">$3.25</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?auto=format&fit=crop&w=600&q=80" alt="Latte" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Latte</h3>
+              <p>Smooth espresso with plenty of silky steamed milk and light foam.</p>
+              <div class="card-footer"><span class="price">$4.75</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?auto=format&fit=crop&w=600&q=80" alt="Americano" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Americano</h3>
+              <p>Espresso topped with hot water for a clean, long and smooth cup.</p>
+              <div class="card-footer"><span class="price">$3.75</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=600&q=80" alt="Mocha" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Mocha</h3>
+              <p>Espresso, dark chocolate and steamed milk, finished with whipped cream.</p>
+              <div class="card-footer"><span class="price">$5.25</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+
+          <article class="card product">
+            <div class="card-img"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80" alt="Cold Coffee" loading="lazy"></div>
+            <div class="card-body">
+              <h3>Cold Coffee</h3>
+              <p>Slow-steeped coffee over ice with a splash of cream. Pure refreshment.</p>
+              <div class="card-footer"><span class="price">$4.95</span><a href="#contact" class="btn btn-brown btn-small">Order Now</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section id="why" class="section why">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-sub">Four things we never compromise on.</p>
+
+        <div class="why-grid">
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">🌱</span>
+            <h3>Fresh Coffee Beans</h3>
+            <p>Roasted in-house every morning and used within days.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">👨‍🍳</span>
+            <h3>Professional Baristas</h3>
+            <p>Trained for hundreds of hours to pull the perfect shot.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">🥛</span>
+            <h3>Quality Ingredients</h3>
+            <p>Fresh local milk, real chocolate and no artificial syrups.</p>
+          </article>
+          <article class="card feature">
+            <span class="icon" aria-hidden="true">🛋️</span>
+            <h3>Cozy Environment</h3>
+            <p>Warm lighting, soft seating and free Wi-Fi to settle into.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== REVIEWS ========== -->
+    <section id="reviews" class="section reviews">
+      <div class="container">
+        <h2 class="section-title">Customer Reviews</h2>
+        <p class="section-sub">What our regulars say.</p>
+
+        <div class="review-grid">
+          <blockquote class="card review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>The best cappuccino in town. The foam is perfect and the staff remember my order every morning.</p>
+            <footer>Priya Sharma</footer>
+          </blockquote>
+          <blockquote class="card review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>My go-to spot for working remotely. Great coffee, quiet corners and genuinely friendly people.</p>
+            <footer>Daniel Cooper</footer>
+          </blockquote>
+          <blockquote class="card review">
+            <div class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</div>
+            <p>Their cold coffee got me through the summer. I also take home a bag of beans every weekend.</p>
+            <footer>Amara Okafor</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Questions, bulk orders or just saying hello? We would love to hear from you.</p>
+
+        <div class="contact-grid">
+          <address class="contact-info">
+            <p><strong>Address</strong><br>42 Roaster Lane, Old Town, Delhi 110001</p>
+            <p><strong>Phone</strong><br><a href="tel:+911123456789">+91 11 2345 6789</a></p>
+            <p><strong>Email</strong><br><a href="mailto:hello@emberandbean.example">hello@emberandbean.example</a></p>
+            <p><strong>Hours</strong><br>Daily, 7:00 am to 10:00 pm</p>
+          </address>
+
+          <!-- Visual only: no backend, so the form does not send anything -->
+          <form class="contact-form" action="#contact">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+            <button type="submit" class="btn btn-gold">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo"><span class="logo-mark" aria-hidden="true">☕</span> Ember &amp; Bean</a>
+        <p class="footer-note">Freshly roasted. Carefully poured.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Social media">
+        <h4>Follow Us</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">X (Twitter)</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">&copy; 2026 Ember &amp; Bean Coffee Roasters. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
